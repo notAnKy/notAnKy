@@ -11,39 +11,6 @@
   <a href="https://notanky.itch.io/the-substitute-king"><img src="https://img.shields.io/badge/My_game_on_itch.io-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white" alt="My game on itch.io"></a>
 </p>
 
-## Games
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://play-substitute-king.vercel.app"><img src="https://raw.githubusercontent.com/notAnKy/play-substitute-king/main/pictures/share.jpg" alt="The Substitute King" width="100%"></a>
-      <h3>The Substitute King</h3>
-      <p>A card game where you steal your enemy's next move and hit him with it. Over 180 cards, three characters and a story that goes on each time you die.</p>
-      <p><a href="https://play-substitute-king.vercel.app"><b>Website</b></a> · <a href="https://notanky.itch.io/the-substitute-king"><b>itch.io</b></a> · <a href="https://github.com/notAnKy/play-substitute-king/releases/latest"><b>Download</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://zombieworldweb.vercel.app"><img src="https://raw.githubusercontent.com/notAnKy/zombieworldweb/main/img/share.jpg" alt="Zombie World" width="100%"></a>
-      <h3>Zombie World</h3>
-      <p>3D zombie survival, alone or with up to three friends. Seven lands, 29 guns, six bosses and a town you build yourself.</p>
-      <p><a href="https://zombieworldweb.vercel.app"><b>Website</b></a> · <a href="https://github.com/notAnKy/zombieworldweb/releases/latest"><b>Download</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://wraith-hollow-spire.vercel.app"><img src="https://raw.githubusercontent.com/notAnKy/wraith-hollow-spire/main/docs/media/swing.jpg" alt="Wraith: Hollow Spire" width="100%"></a>
-      <h3>Wraith: Hollow Spire</h3>
-      <p>Swing, glide and dive through a neon comic-book city, right in your browser.</p>
-      <p><a href="https://wraith-hollow-spire.vercel.app"><b>Play now</b></a> · <a href="https://github.com/notAnKy/wraith-hollow-spire"><b>Code</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://riftbound-web-iota.vercel.app"><img src="https://raw.githubusercontent.com/notAnKy/riftbound-survivors/main/docs/screenshots/boss.png" alt="Riftbound Survivors" width="100%"></a>
-      <h3>Riftbound Survivors</h3>
-      <p>You move, your weapons fire themselves. 20 waves, a shop between each, and local co-op for two.</p>
-      <p><a href="https://riftbound-web-iota.vercel.app"><b>Website</b></a> · <a href="https://github.com/notAnKy/riftbound-survivors"><b>Code</b></a></p>
-    </td>
-  </tr>
-</table>
-
 ## Windows apps
 
 <table>
@@ -84,6 +51,39 @@
       <h3>SYN Flood IDPS</h3>
       <p>Detects a denial-of-service attack with machine learning and blocks the attacker automatically. Seven models compared on traffic I recorded myself.</p>
       <p><a href="https://github.com/notAnKy/syn-flood-idps"><b>Code</b></a> · <a href="https://syn-flood-idps-presentation.vercel.app"><b>3D presentation</b></a></p>
+    </td>
+  </tr>
+</table>
+
+## Games
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://play-substitute-king.vercel.app"><img src="https://raw.githubusercontent.com/notAnKy/play-substitute-king/main/pictures/share.jpg" alt="The Substitute King" width="100%"></a>
+      <h3>The Substitute King</h3>
+      <p>A card game where you steal your enemy's next move and hit him with it. Over 180 cards, three characters and a story that goes on each time you die.</p>
+      <p><a href="https://play-substitute-king.vercel.app"><b>Website</b></a> · <a href="https://notanky.itch.io/the-substitute-king"><b>itch.io</b></a> · <a href="https://github.com/notAnKy/play-substitute-king/releases/latest"><b>Download</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://zombieworldweb.vercel.app"><img src="https://raw.githubusercontent.com/notAnKy/zombieworldweb/main/img/share.jpg" alt="Zombie World" width="100%"></a>
+      <h3>Zombie World</h3>
+      <p>3D zombie survival, alone or with up to three friends. Seven lands, 29 guns, six bosses and a town you build yourself.</p>
+      <p><a href="https://zombieworldweb.vercel.app"><b>Website</b></a> · <a href="https://github.com/notAnKy/zombieworldweb/releases/latest"><b>Download</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://wraith-hollow-spire.vercel.app"><img src="https://raw.githubusercontent.com/notAnKy/wraith-hollow-spire/main/docs/media/swing.jpg" alt="Wraith: Hollow Spire" width="100%"></a>
+      <h3>Wraith: Hollow Spire</h3>
+      <p>Swing, glide and dive through a neon comic-book city, right in your browser.</p>
+      <p><a href="https://wraith-hollow-spire.vercel.app"><b>Play now</b></a> · <a href="https://github.com/notAnKy/wraith-hollow-spire"><b>Code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://riftbound-web-iota.vercel.app"><img src="https://raw.githubusercontent.com/notAnKy/riftbound-survivors/main/docs/screenshots/boss.png" alt="Riftbound Survivors" width="100%"></a>
+      <h3>Riftbound Survivors</h3>
+      <p>You move, your weapons fire themselves. 20 waves, a shop between each, and local co-op for two.</p>
+      <p><a href="https://riftbound-web-iota.vercel.app"><b>Website</b></a> · <a href="https://github.com/notAnKy/riftbound-survivors"><b>Code</b></a></p>
     </td>
   </tr>
 </table>
